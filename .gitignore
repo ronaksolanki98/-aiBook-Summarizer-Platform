@@ -1,0 +1,21 @@
+# Node
+node_modules/
+.env
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Next.js
+.next/
+out/
+
+# VSCode
+.vscode/
+
+# Uploads
+uploads/
+
+# Mac files
+.DS_Store
